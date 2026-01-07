@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "title": "dog walking in town",
+    "description": "Daily dog walking in the city center. The dog is friendly and used to a leash.",
+    "pet": "dog",
+    "services": ["walking", "feeding"],
+    "location": "Eskilstuna",
+    "status": "available"
+  },
+  {
+    "id": 2,
+    "title": "overnight with dog",
+    "description": "Overnight care for a calm dog. Includes evening walk and morning feeding.",
+    "pet": "dog",
+    "services": ["walking", "feeding", "overnight"],
+    "location": "Eskilstuna",
+    "status": "available"
+  },
+  {
+    "id": 3,
+    "title": "dog walking (already booked)",
+    "description": "Short dog walking job that has already been booked.",
+    "pet": "dog",
+    "services": ["walking"],
+    "location": "Eskilstuna",
+    "status": "booked"
+  },
+  {
+    "id": 4,
+    "title": "cat feeding",
+    "description": "Visit to feed a cat once per day while the owner is away.",
+    "pet": "cat",
+    "services": ["feeding"],
+    "location": "Västerås",
+    "status": "available"
+  },
+  {
+    "id": 5,
+    "title": "cat sitting overnight",
+    "description": "Overnight stay to take care of a cat, including feeding and litter box cleaning.",
+    "pet": "cat",
+    "services": ["feeding", "overnight"],
+    "location": "Eskilstuna",
+    "status": "available"
+  },
+  {
+    "id": 6,
+    "title": "long dog walk",
+    "description": "Long outdoor walk for an energetic dog that needs extra exercise.",
+    "pet": "dog",
+    "services": ["walking", "longwalk"],
+    "location": "Västerås",
+    "status": "available"
+  },
+  {
+    "id": 7,
+    "title": "dog walking in town",
+    "description": "Regular dog walking job during daytime hours.",
+    "pet": "dog",
+    "services": ["walking", "feeding"],
+    "location": "Eskilstuna",
+    "status": "available"
+  },
+  {
+    "id": 8,
+    "title": "overnight with dog",
+    "description": "Dog sitting overnight for a weekend. Calm dog, easy routine.",
+    "pet": "dog",
+    "services": ["walking", "feeding", "overnight"],
+    "location": "Eskilstuna",
+    "status": "available"
+  },
+  {
+    "id": 9,
+    "title": "dog walking (already booked)",
+    "description": "Booked dog walking job, not available anymore.",
+    "pet": "dog",
+    "services": ["walking"],
+    "location": "Eskilstuna",
+    "status": "booked"
+  },
+  {
+    "id": 10,
+    "title": "cat feeding visit",
+    "description": "Short daily visit to feed a cat and check that everything is fine.",
+    "pet": "cat",
+    "services": ["feeding"],
+    "location": "Västerås",
+    "status": "available"
+  },
+  {
+    "id": 11,
+    "title": "cat sitting overnight",
+    "description": "Overnight cat care while the owner is travelling.",
+    "pet": "cat",
+    "services": ["feeding", "overnight"],
+    "location": "Eskilstuna",
+    "status": "available"
+  },
+  {
+    "id": 12,
+    "title": "long dog walk",
+    "description": "Extended dog walking session in a nearby park or forest area.",
+    "pet": "dog",
+    "services": ["walking", "longwalk"],
+    "location": "Västerås",
+    "status": "available"
+  },
+  {
+    "id": 13,
+    "title": "daily cat feeding",
+    "description": "Daily feeding and short interaction with a cat.",
+    "pet": "cat",
+    "services": ["feeding"],
+    "location": "Eskilstuna",
+    "status": "available"
+  },
+  {
+    "id": 14,
+    "title": "cat overnight care",
+    "description": "Overnight supervision of a cat, including feeding and companionship.",
+    "pet": "cat",
+    "services": ["overnight"],
+    "location": "Västerås",
+    "status": "available"
+  },
+  {
+    "id": 15,
+    "title": "cat feeding and check-in",
+    "description": "Booked cat feeding job with a short daily check-in.",
+    "pet": "cat",
+    "services": ["feeding"],
+    "location": "Eskilstuna",
+    "status": "booked"
+  }
+]
+
